@@ -2,6 +2,7 @@
 
 namespace Wexample\PhpHtml\Helper;
 
+use function htmlspecialchars;
 use function implode;
 use function is_null;
 use function preg_replace;
@@ -22,14 +23,17 @@ class DomHelper
         'span' => false,
     ];
 
+    /**
+     * Values are escaped: an attribute may carry json or text typed by
+     * someone, and a quote in it would close the attribute.
+     */
     public static function buildTagAttributes(array $attributes): string
     {
         $output = [];
-        $attributes = $attributes ?: [];
 
         foreach ($attributes as $key => $value) {
             if (null !== $value) {
-                $output[] = $key . '="' . $value . '"';
+                $output[] = $key . '="' . htmlspecialchars((string) $value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') . '"';
             }
         }
 
