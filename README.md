@@ -1,6 +1,6 @@
 # php_html
 
-Version: 0.2.0
+Version: 0.2.1
 
 Useful, helpers for html tags manipulations
 
