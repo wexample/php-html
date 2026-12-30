@@ -3,7 +3,7 @@
   "description": "Useful, helpers for html tags manipulations",
   "type": "library",
   "license": "MIT",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "autoload": {
     "psr-4": {
       "Wexample\\PhpHtml\\": "src/"
