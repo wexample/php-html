@@ -4,7 +4,7 @@ domains: []
 git:
   publication_strategy: main_push
 global:
-  name: php_html
+  name: php-html
   type: app
   version: 0.2.4
 wex:
